@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>hello</title>
+    
+    <style>
+        /* ----------------------------------------------------
+           1. CORE AESTHETIC & CALM VIBE
+        ---------------------------------------------------- */
+        body {
+            font-family: "Courier New", Courier, monospace;
+            color: #00FF00; /* Main text color */
+            
+            /* === FULL-SCREEN STILL BACKGROUND === */
+            background-image: url('https://cdn.esahubble.org/archives/images/screen/potw1707a.jpg');
+            background-repeat: no-repeat;  /* Prevents the image from repeating */
+            background-size: cover;        /* Stretches the image to fit the entire screen */
+            background-attachment: fixed;  /* Locks the image in place so it stays still when scrolling */
+            background-position: center;   /* Centers the image */
+            
+            margin: 0;
+            padding: 0;
+            cursor: crosshair; /* Weird/Retro cursor */
+        }
+
+        /* 2000s Custom Scrollbar (Works in Chrome/Safari) */
+        ::-webkit-scrollbar { width: 12px; background-color: #000; }
+        ::-webkit-scrollbar-thumb { background: #00FF00; border: 2px solid #000; }
+
+        /* ----------------------------------------------------
+           2. CENTERING & LAYOUT
+        ---------------------------------------------------- */
+        .portal-wrapper {
+            display: flex;
+            justify-content: center; /* Horizontally centered */
+            align-items: center;     /* Vertically centered */
+            min-height: 100vh;
+            width: 100%;
+        }
+
+        /* The Main 'Container' */
+        .content-box {
+            background-image: url('https://cdn.esahubble.org/archives/images/screen/potw1707a.jpg');
+            background-size: cover;
+            background-position: center;
+
+            background-color: rgba(0, 0, 0, 0.6);
+            background-blend-mode: overlay;
+
+            border: 4px inset #00FFFF; /* 'Inset' looks 3D/Retro */
+            padding: 30px;
+            max-width: 600px;
+            width: 80%;
+
+            /* Keeps all text centered in the middle of the box */
+            text-align: center;
+        }
+
+        /* ----------------------------------------------------
+           3. TYPOGRAPHY & EFFECTS
+        ---------------------------------------------------- */
+        h1 {
+            font-family: "Arial Black", Gadget, sans-serif;
+            color: #FFFF00; /* Yellow header */
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px #FFF700; /* Glitchy offset shadow */
+        }
+
+        /* Essential 2000s <blink> effect (CSS simulation) */
+        .blink {
+            animation: blinker 1.5s linear infinite;
+            color: #00FFFF; /* Cyan blink */
+            font-weight: bold;
+        }
+
+        @keyframes blinker {
+            50% { opacity: 0; }
+        }
+
+        /* Weird link styling */
+        a {
+            color: cyan;
+            text-decoration: underline;
+        }
+        a:hover {
+            color: #FF00FF;
+            background-color: yellow; /* Classic GeoCities hover effect */
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="portal-wrapper">
+        <div class="content-box">
+            
+            <h1>WIENERVILLE</h1>
+            
+            <p>this is my 
+               <span class="blink">[HOMEPAGE]</span>.
+            </p>
+            
+            <hr width="80%" color="#00FFFF">
+            
+            <p>thanks 4 stopping by to visit!!</p>
+            <p>¡¡¡THX THX THX THX THX THX!!!!</p>
+            
+            <br>
+            
+            <marquee scrollamount="5" direction="left">
+                <font color="cyan">* ~ WIENERVILLE &nbsp; * &nbsp; DACHSHUNDS &nbsp; * &nbsp; SHIH TZU ~ *</font>
+            </marquee>
+            
+            <br><br>
+            
+            <p>photo gallery:</p>
+            <p>[<a href="dachshunds.html">dachshunds </a>]</p> 
+            <p>[<a href="shihtzu.html">shihtzu</a>]</p> 
+            [<a href="guestbook.html">guestbook</a>]
+
+        </div>
+    </div>
+<div style="margin-top: 20px;">
+    <p style="font-size: 11px; color: #00FFFF; margin-bottom: 5px;">🎵 NOW PLAYING 🎵</p>
+    <audio controls loop style="height: 30px; width: 220px;">
+        <source src="music.mp3" type="audio/mpeg">
+        Your browser does not support the audio element.
+    </audio>
+</div>
+</body>
+</html>
